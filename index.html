@@ -799,9 +799,8 @@ function getLine(i,tail=false){
  }else if(piano()){
   offsets=verseOffsets[k-9]
   if(full&&i>=17&&i<=20){
-   text=text.split(' ').slice(1).join(' ')+' '+['Do!','Re!','Mi!','Fa!'][i-17]
-   offsets=offsets.slice(1).concat(14)
-   tip='老師先唱，小朋友接最後一個音！'
+   text=['Do!','Re!','Mi!','Fa!'][i-17]+' A '+text.split(' ').slice(2).join(' ')
+   tip='小朋友先唱唱名，老師接後面！'
   }
   if(full&&i===21)text='So! A needle pulling thread'
   if(full&&i===22)text='La! A note to follow So!'
